@@ -12,34 +12,34 @@
   <defs><clipPath id="bar"><rect x="25" y="52" width="270" height="8" rx="4"/></clipPath></defs>
   <rect x="25" y="52" width="270" height="8" rx="4" fill="#2d313a"/>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="52" width="124.62" height="8" fill="#f1e05a"/>
-    <rect x="149.62" y="52" width="89.06" height="8" fill="#3178c6"/>
-    <rect x="238.68" y="52" width="22.33" height="8" fill="#e34c26"/>
-    <rect x="261.01" y="52" width="15.53" height="8" fill="#3572A5"/>
-    <rect x="276.54" y="52" width="6.08" height="8" fill="#336790"/>
-    <rect x="282.61" y="52" width="5.19" height="8" fill="#c6538c"/>
-    <rect x="287.80" y="52" width="5.05" height="8" fill="#663399"/>
-    <rect x="292.85" y="52" width="2.15" height="8" fill="#00B4AB"/>
+    <rect x="25.00" y="52" width="122.18" height="8" fill="#f1e05a"/>
+    <rect x="147.18" y="52" width="91.21" height="8" fill="#3178c6"/>
+    <rect x="238.40" y="52" width="21.91" height="8" fill="#e34c26"/>
+    <rect x="260.30" y="52" width="15.23" height="8" fill="#3572A5"/>
+    <rect x="275.54" y="52" width="7.31" height="8" fill="#336790"/>
+    <rect x="282.85" y="52" width="5.09" height="8" fill="#c6538c"/>
+    <rect x="287.94" y="52" width="4.95" height="8" fill="#663399"/>
+    <rect x="292.89" y="52" width="2.11" height="8" fill="#00B4AB"/>
   </g>
   <g transform="translate(25, 86)">
     <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-    <text x="16" y="0" class="lang">JavaScript 46.2%</text>
+    <text x="16" y="0" class="lang">JavaScript 45.3%</text>
   </g>
   <g transform="translate(160, 86)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-    <text x="16" y="0" class="lang">TypeScript 33.0%</text>
+    <text x="16" y="0" class="lang">TypeScript 33.8%</text>
   </g>
   <g transform="translate(25, 108)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-    <text x="16" y="0" class="lang">HTML 8.3%</text>
+    <text x="16" y="0" class="lang">HTML 8.1%</text>
   </g>
   <g transform="translate(160, 108)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
-    <text x="16" y="0" class="lang">Python 5.8%</text>
+    <text x="16" y="0" class="lang">Python 5.6%</text>
   </g>
   <g transform="translate(25, 130)">
     <circle cx="5" cy="-4" r="5" fill="#336790"/>
-    <text x="16" y="0" class="lang">PLpgSQL 2.3%</text>
+    <text x="16" y="0" class="lang">PLpgSQL 2.7%</text>
   </g>
   <g transform="translate(160, 130)">
     <circle cx="5" cy="-4" r="5" fill="#c6538c"/>
@@ -47,7 +47,7 @@
   </g>
   <g transform="translate(25, 152)">
     <circle cx="5" cy="-4" r="5" fill="#663399"/>
-    <text x="16" y="0" class="lang">CSS 1.9%</text>
+    <text x="16" y="0" class="lang">CSS 1.8%</text>
   </g>
   <g transform="translate(160, 152)">
     <circle cx="5" cy="-4" r="5" fill="#00B4AB"/>
